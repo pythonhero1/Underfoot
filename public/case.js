@@ -1,0 +1,2 @@
+import { html, $, put } from './ui.js'; const R = await fetch('/results.json').then(r => r.json()), pc = (a, b) => Math.round(a / b * 100) + '%';
+put($('#facts'), [['Real contracts tested', R.contracts], ['Lawyers’ clauses found', `${R.found} of ${R.there}`], ['Flags that matched', pc(R.right, R.flagged)], ['Same test, keyword search', pc(R.words.right, R.words.flagged)], ['AI download', '23 MB'], ['AI cost for each contract', '£0']].map(([a, b]) => html`<dt>${a}</dt><dd>${b}</dd>`));

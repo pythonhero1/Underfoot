@@ -1,0 +1,5 @@
+// Reads the three sample contracts with the real model and saves the result for the landing page and the demo team.
+import fs from 'fs'; import ort from './ort.mjs'; import { Tokens } from '../public/tokens.js'; import { spot } from '../public/spot.js'; import { judge, defaults, dates } from '../public/rules.js';
+ const A = 'public/ai/', s = await ort.InferenceSession.create(fs.readFileSync(A + 'model.onnx')), t = new Tokens(fs.readFileSync(A + 'vocab.txt', 'utf8')), m = JSON.parse(fs.readFileSync(A + 'model.json')), o = {};
+for (const n of ['roomlight', 'cottonwell', 'halfmoon']) { const x = fs.readFileSync(`public/samples/${n}.txt`, 'utf8'), r = await spot(ort, s, t, m, x); o[n] = { clauses: r.clauses }; const cl = r.clauses.map(c => ({ ...c, t: x.slice(c.a, c.b) })), j = judge(cl, defaults()); console.log('\n' + n, j.traps, j.loose, j.ok, JSON.stringify(dates(cl))); j.list.forEach(c => console.log(' ', c.level.padEnd(5), c.k.padEnd(10), c.p, c.t.slice(0, 90).replace(/\n/g, ' '), '|', c.why)); }
+fs.writeFileSync('public/samples/read.json', JSON.stringify(o));

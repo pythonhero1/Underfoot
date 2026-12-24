@@ -1,0 +1,4 @@
+// The browser's own runtime, started outside a browser: it asks for its files with fetch, so hand them over from disk.
+import fs from 'fs'; import { fileURLToPath } from 'url'; const net = globalThis.fetch;
+globalThis.fetch = (u, o) => { const s = String(u?.url || u); if (process.env.SHOW) console.log('asks for', s.slice(0, 120)); return s.endsWith('.wasm') ? Promise.resolve(new Response(fs.readFileSync(new URL('../public/ai/ort-wasm-simd-threaded.wasm', import.meta.url)), { headers: { 'content-type': 'application/wasm' } })) : s.startsWith('file:') ? Promise.resolve(new Response(fs.readFileSync(fileURLToPath(s)))) : net(u, o); };
+const ort = await import('onnxruntime-web/wasm'); ort.env.wasm.wasmPaths = new URL('../node_modules/onnxruntime-web/dist/', import.meta.url).href; ort.env.wasm.numThreads = +process.env.THREADS || 1; export default ort;

@@ -1,0 +1,103 @@
+SOFTWARE SUBSCRIPTION AGREEMENT
+
+This Software Subscription Agreement is made on 2 November 2026 between Roomlight Software Limited, a company registered in England ("Roomlight"), and Lantern Row Hotels Limited, a company registered in England (the "Customer").
+
+1. DEFINITIONS
+
+1.1 "Service" means the Roomlight hotel booking platform, including its website widgets, reports and mobile application, as updated from time to time.
+
+1.2 "Customer Data" means all information that the Customer or its guests enter into the Service.
+
+1.3 "Fees" means the charges set out in the Order Form, as changed under clause 4.
+
+1.4 "Order Form" means the form signed by both parties that lists the hotels covered and the Fees payable.
+
+2. THE SERVICE
+
+2.1 Roomlight grants the Customer a non-exclusive, non-transferable right to use the Service during the Term for the Customer's own business at the hotels listed in the Order Form.
+
+2.2 Roomlight will use reasonable efforts to keep the Service available at all times except during planned maintenance.
+
+2.3 The Customer shall keep its passwords safe and shall tell Roomlight promptly if it believes that someone else has used them.
+
+2.4 The Service may be used for no more than 220 rooms in total. If the Customer goes above 220 rooms, Roomlight may charge its list price for every additional room from the first day of the month in which the limit was passed.
+
+3. TERM AND RENEWAL
+
+3.1 This Agreement starts on 1 December 2026 and continues for an initial term of thirty-six (36) months, ending on 30 November 2029.
+
+3.2 At the end of the initial term, this Agreement shall automatically renew for successive periods of twenty-four (24) months each, unless either party gives notice under clause 3.3.
+
+3.3 A party that does not wish this Agreement to renew must give the other party written notice of non-renewal at least one hundred and eighty (180) days before the end of the then-current term.
+
+3.4 Roomlight may terminate this Agreement for any reason or for no reason by giving the Customer thirty (30) days' written notice.
+
+3.5 Either party may terminate this Agreement at once by written notice if the other party commits a serious breach and does not put it right within thirty (30) days of being asked to do so.
+
+4. FEES
+
+4.1 The Customer shall pay the Fees monthly in advance by direct debit.
+
+4.2 The Customer commits to pay Fees of at least £28,000 in each contract year, whether or not it uses the Service, and shall pay any shortfall within fourteen (14) days after the end of that year.
+
+4.3 In addition to the Fees, the Customer shall pay Roomlight two per cent (2%) of the revenue from every booking made through the Service.
+
+4.4 Roomlight may increase the Fees once in each year by giving sixty (60) days' notice.
+
+4.5 If the Customer ends this Agreement before the end of the then-current term, the Customer shall immediately pay Roomlight, as liquidated damages and not as a penalty, an amount equal to seventy-five per cent (75%) of the Fees that would have been payable for the rest of that term.
+
+5. EXCLUSIVITY
+
+5.1 During the Term, the Customer shall use the Service as its only booking system and shall not buy, trial or use any product or service that competes with the Service at any of its hotels.
+
+6. DATA AND OWNERSHIP
+
+6.1 Roomlight owns all rights in the Service, including any improvement that is suggested by the Customer.
+
+6.2 The Customer hereby assigns to Roomlight all right, title and interest in any reports, templates, designs and other materials that the Customer creates using the Service.
+
+6.3 The Customer grants Roomlight a perpetual, irrevocable, worldwide licence to use Customer Data in anonymous form to develop and sell its products.
+
+6.4 Each party shall keep the other party's confidential information secret and shall use it only for the purposes of this Agreement.
+
+7. RECORDS
+
+7.1 Roomlight may, on five (5) days' notice, enter the Customer's premises during business hours to inspect and audit the Customer's records and systems to check that the Customer is complying with this Agreement.
+
+7.2 If an audit shows that the Customer has underpaid by more than three per cent (3%), the Customer shall also pay the cost of the audit.
+
+8. LIABILITY
+
+8.1 Roomlight's total liability to the Customer under or in connection with this Agreement, whether in contract, tort or otherwise, shall not exceed the Fees paid by the Customer in the one (1) month before the event giving rise to the claim.
+
+8.2 Roomlight shall not be liable for any loss of profit, loss of bookings or any indirect or consequential loss.
+
+8.3 Nothing in this Agreement limits the Customer's liability to Roomlight, which shall be unlimited.
+
+8.4 Nothing in this Agreement limits either party's liability for death or personal injury caused by its negligence, or for fraud.
+
+9. AFTER THE AGREEMENT ENDS
+
+9.1 When this Agreement ends, the Customer shall stop using the Service at once.
+
+9.2 For sixty (60) days after this Agreement ends, Roomlight shall, if the Customer asks and pays Roomlight's standard hourly rates, provide a copy of the Customer Data and reasonable help in moving to another supplier.
+
+10. GENERAL
+
+10.1 The Customer may not assign or transfer this Agreement or any of its rights under it without Roomlight's prior written consent, which Roomlight may refuse for any reason.
+
+10.2 Roomlight may terminate this Agreement by written notice if there is a change in control of the Customer, including by the sale of a majority of its shares.
+
+10.3 During the Term and for twelve (12) months afterwards, the Customer shall not employ, or try to employ, any person who works for Roomlight.
+
+10.4 Notices must be in writing and sent to the registered office of the party receiving them.
+
+10.5 If any part of this Agreement is found to be invalid, the rest of it stays in force.
+
+10.6 This Agreement is the whole agreement between the parties about its subject and replaces all earlier discussions.
+
+10.7 This Agreement is governed by the laws of England and Wales, and the courts of England and Wales shall have exclusive jurisdiction.
+
+Signed for Roomlight Software Limited
+
+Signed for Lantern Row Hotels Limited
