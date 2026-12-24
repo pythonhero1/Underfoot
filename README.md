@@ -64,3 +64,13 @@ The public demo leaves this off, and changes plans without a card. The code foll
 - Reading in the browser: ONNX Runtime Web (MIT). PDFs: PDF.js (Apache 2.0).
 - Typefaces: Young Serif, Literata, Schibsted Grotesk (SIL Open Font Licence).
 - The 3D pictures (`pictures-3d/`), sample contracts and icons were made for this project.
+
+## Hosting on Vercel
+
+Import the repository and deploy. `vercel.json` holds everything Vercel needs: nothing is installed or built, the `public` folder is served as it is, and page addresses, headers match the Cloudflare set-up.
+
+Vercel only serves files here, so the server code in `src/` runs inside the visitor's browser instead (`public/local/`, made by `npm run build:vercel`). It is the same code on the same SQL, with the database kept in that browser. Limits to know about:
+
+- Everything stays in one browser. Invitations and shared links open only in the browser that made them, and card payments are off.
+- Its rules can be bypassed by someone editing their own copy, which is fine for a demonstration and not for real use. For real use, deploy the server version.
+- Run `npm run build:vercel` again after changing `src/`, `migrations/` or the shared rules, and commit the result.

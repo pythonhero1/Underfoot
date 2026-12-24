@@ -71,5 +71,5 @@ async function api(req, env) {
   need(false, 404, 'We couldn’t find that.');
 }
 export default {
-  async fetch(req, env) { try { return await api(req, env); } catch (e) { if (!(e instanceof Stop)) console.error(e); return new Response(JSON.stringify({ error: e instanceof Stop ? e.message : 'Something went wrong on our side. Please try again.', ...e.more }), { status: e.status || 500, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } }); } },
+  async fetch(req, env) { if (new URL(req.url).pathname === '/api/where') return Response.json({ server: 'there' }); try { return await api(req, env); } catch (e) { if (!(e instanceof Stop)) console.error(e); return new Response(JSON.stringify({ error: e instanceof Stop ? e.message : 'Something went wrong on our side. Please try again.', ...e.more }), { status: e.status || 500, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } }); } },
   async scheduled(_, env) { const now = Date.now(), db = env.DB; if (env.DEMO !== 'off') for (const w of (await db.prepare('SELECT id FROM workspaces WHERE made < ? LIMIT 50').bind(now - DAY).all()).results) await wipe(db, w.id); await db.batch([db.prepare('DELETE FROM asks WHERE at < ?').bind(now - DAY), ...['codes', 'sessions', 'invites', 'shares'].map(t => db.prepare(`DELETE FROM ${t} WHERE expires < ?`).bind(now))]); } };

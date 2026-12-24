@@ -7,11 +7,13 @@
     "@fontsource-variable/literata": "^5.3.1",
     "@fontsource-variable/schibsted-grotesk": "^5.3.1",
     "@fontsource/young-serif": "^5.3.1",
+    "axe-core": "^4.14.1",
+    "esbuild": "^0.28.2",
     "onnxruntime-web": "^1.31.1",
     "pdfjs-dist": "^6.5.438",
-    "axe-core": "^4.14.1",
-    "wrangler": "^4.177.0",
-    "sharp": "^0.35.6"
+    "sharp": "^0.35.6",
+    "sql.js": "^1.17.0",
+    "wrangler": "^4.177.0"
   },
   "description": "Demonstration project: AI contract review product",
   "scripts": {
@@ -20,6 +22,7 @@
     "test": "node --test test/rules.test.js",
     "test:api": "node --test test/api.test.js",
     "test:browser": "node test/browser.cjs",
-    "deploy": "wrangler d1 migrations apply DB --remote && wrangler deploy"
+    "deploy": "wrangler d1 migrations apply DB --remote && wrangler deploy",
+    "build:vercel": "node vercel/build.mjs"
   }
 }
