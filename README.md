@@ -63,11 +63,12 @@ The public demo leaves this off, and changes plans without a card. The code foll
 - Starting model: all-MiniLM-L6-v2 by sentence-transformers (Apache 2.0). We trained it further.
 - Reading in the browser: ONNX Runtime Web (MIT). PDFs: PDF.js (Apache 2.0).
 - Typefaces: Young Serif, Literata, Schibsted Grotesk (SIL Open Font Licence).
-- The 3D pictures (`pictures-3d/`), sample contracts and icons were made for this project.
+- The walk on the front page: three.js (MIT), our own scene in `walk/`. `npm run build:walk` bundles it, and `node walk/pictures.cjs` retakes the still pictures shown without 3D
+- The earlier 3D pictures (`pictures-3d/`), sample contracts and icons were made for this project.
 
 ## Hosting on Vercel
 
-Import the repository and deploy. `vercel.json` holds everything Vercel needs: nothing is installed or built, the `public` folder is served as it is, and page addresses, headers match the Cloudflare set-up.
+Import the repository and deploy. `vercel.json` holds everything Vercel needs: nothing is installed or built, the `public` folder is served as it is, and page addresses and headers match the Cloudflare set-up.
 
 Vercel only serves files here, so the server code in `src/` runs inside the visitor's browser instead (`public/local/`, made by `npm run build:vercel`). It is the same code on the same SQL, with the database kept in that browser. Limits to know about:
 

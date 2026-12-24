@@ -13,6 +13,7 @@
     "pdfjs-dist": "^6.5.438",
     "sharp": "^0.35.6",
     "sql.js": "^1.17.0",
+    "three": "^0.188.0",
     "wrangler": "^4.177.0"
   },
   "description": "Demonstration project: AI contract review product",
@@ -23,6 +24,7 @@
     "test:api": "node --test test/api.test.js",
     "test:browser": "node test/browser.cjs",
     "deploy": "wrangler d1 migrations apply DB --remote && wrangler deploy",
-    "build:vercel": "node vercel/build.mjs"
+    "build:vercel": "node vercel/build.mjs",
+    "build:walk": "node walk/build.mjs"
   }
 }
