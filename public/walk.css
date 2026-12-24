@@ -23,3 +23,6 @@ body[data-at="1"]{background:#dfeaf6}body[data-at="2"]{background:#ffd676}body[d
 /* the other pages, in the same light */
 @media screen{.lead{margin-top:-92px;padding-top:clamp(150px,17vw,280px);min-height:min(92vh,860px);display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:linear-gradient(90deg,#120c22e6,#120c2200 72%),url(/pictures/walk-4.jpg) center/cover}body:has(.lead) .top{color:#fff}body:has(.lead) .top .btn{background:#fff;color:var(--ink)}body:has(.lead) .logo path:first-child{fill:#fff}.lead h1{max-width:8em}.lead p{max-width:27em}.gatepage{background:#ffd676 url(/pictures/walk-2.jpg) center/cover fixed}}
 @media(max-width:820px){.lead{background-image:linear-gradient(0deg,#120c22f2 50%,#120c2230),url(/pictures/walk-phone-4.jpg)}.gatepage{background-image:url(/pictures/walk-phone-2.jpg)}}
+
+/* A solid footer over the 3D scene makes Chromium shift the picture, so it is very slightly see-through. */
+.foot{background:color-mix(in srgb,var(--ink) 98.8%,transparent)}
