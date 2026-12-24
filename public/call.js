@@ -15,4 +15,3 @@ export async function call(path, init = {}) {
   if (!navigator.onLine) throw new TypeError('No connection'); // behave as a real server would
   return (await import('/local/server.js')).handle(path, init);
 }
-where().then(k => { if (k === 'here') document.querySelector('.demo:not(#demo), .strip')?.append(' This online copy keeps everything in your own browser.'); }, () => {});
